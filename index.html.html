@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tecnoled | Páginas web y aplicaciones</title>
+<meta name="claude:search" content="Sitio web de Tecnoled, una empresa que crea páginas web y aplicaciones. Muestra servicios, proceso de trabajo y un cotizador de proyectos con total estimado en pesos, además de un ejemplo de asistencia con código QR.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f3f5fb;--tx:#14183a;--mut:#4d5378;--card:#fff;--az:#2b3fd6;--sol:#ffb81f;--ln:#d5d9ec;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0f1230;--tx:#eef0ff;--mut:#b3b8de;--card:#1a1e45;--ln:#31366a}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0f1230;--tx:#eef0ff;--mut:#b3b8de;--card:#1a1e45;--ln:#31366a}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--tx);font:400 1.05rem/1.6 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.08}
+h1{font-size:clamp(2.6rem,6.5vw,4.6rem);font-weight:800}
+h2{font-size:clamp(1.9rem,4vw,2.8rem);margin-bottom:1.5rem}
+.w{max-width:1080px;margin:auto;padding:0 1.25rem}
+nav{display:flex;flex-wrap:wrap;gap:1.25rem;align-items:center;padding-top:1.25rem;padding-bottom:1.25rem}
+nav b{font:800 1.4rem 'Bricolage Grotesque',sans-serif;margin-right:auto}
+a{color:inherit}
+nav a{text-decoration:none;font-weight:600}
+.btn{display:inline-block;background:var(--sol);color:#14183a;border:0;border-radius:99px;padding:.8rem 1.5rem;font:600 1rem Figtree,sans-serif;cursor:pointer;text-decoration:none}
+:focus-visible{outline:3px solid var(--az);outline-offset:3px}
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:3rem;align-items:center;padding-top:3rem;padding-bottom:5rem}
+.hero p{color:var(--mut);margin:1.25rem 0 2rem;max-width:30rem;font-size:1.2rem}
+.demo{background:var(--az);color:#fff;border-radius:28px;padding:1.5rem;text-align:center}
+.sw button{background:none;border:1px solid #fff8;color:#fff;border-radius:99px;padding:.4rem 1.1rem;cursor:pointer;font:600 .95rem Figtree,sans-serif}
+.sw button[aria-pressed=true]{background:#fff;color:#14183a}
+.pant{background:#fff;color:#14183a;margin:1.25rem auto 0;width:100%;height:300px;border-radius:12px;padding:1rem;text-align:left;transition:width .4s,border-radius .4s;border:6px solid #14183a;overflow:hidden}
+.pant.app{width:180px;border-radius:30px}
+.pant h3{font-size:1.25rem;margin-bottom:.75rem}
+.asis{display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:center}
+.app .asis{grid-template-columns:1fr;justify-items:center;gap:.5rem}
+.qr{width:130px;height:130px;background:repeating-conic-gradient(#14183a 0 25%,#fff 0 50%) 0 0/20px 20px;border:8px solid #fff;outline:3px solid var(--az)}
+.app .qr{width:92px;height:92px}
+.lista{list-style:none;padding:0;font-size:.95rem;line-height:1.7}
+.app .lista{font-size:.85rem;line-height:1.5}
+.pant span{display:block;margin-top:.8rem;background:#14183a;color:#fff;text-align:center;border-radius:8px;padding:.45rem;font-weight:600}
+section{padding:4rem 0}
+.serv{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:2rem}
+.serv div{border-top:5px solid var(--az);padding-top:1rem}
+.serv p,.pasos p{color:var(--mut);margin-top:.5rem}
+.pasos{list-style:none;padding:0}
+.pasos li{display:grid;grid-template-columns:3.5rem 1fr;border-top:1px solid var(--ln);padding:1.5rem 0;counter-increment:p}
+.pasos li::before{content:counter(p);font:800 2.4rem/1 'Bricolage Grotesque',sans-serif;color:var(--sol)}
+form{background:var(--card);border-radius:20px;padding:1.5rem;display:grid;gap:1rem;max-width:640px}
+label{display:grid;gap:.3rem;font-weight:600}
+input,select,textarea{font:inherit;color:var(--tx);background:var(--bg);border:1px solid var(--ln);border-radius:10px;padding:.7rem;width:100%}
+fieldset{border:1px solid var(--ln);border-radius:10px;padding:.8rem;display:grid;gap:.4rem}
+legend{font-weight:600}
+fieldset label{display:flex;gap:.6rem;align-items:center;font-weight:400}
+fieldset input{width:auto}
+#total{font:800 2rem 'Bricolage Grotesque',sans-serif}
+#res{white-space:pre-wrap;border:2px dashed var(--az);border-radius:12px;padding:1rem}
+footer{padding:2rem 0;border-top:1px solid var(--ln);color:var(--mut)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<nav class="w"><b>Tecnoled</b><a href="#servicios">Servicios</a><a href="#proceso">Proceso</a><a href="#contacto">Cotizar</a></nav>
+<main>
+<div class="w hero">
+  <div>
+    <h1>Tu negocio, en la web y en el celular</h1>
+    <p>Diseñamos y programamos páginas web y aplicaciones claras, rápidas y fáciles de usar.</p>
+    <a class="btn" href="#contacto">Cotizar mi proyecto</a>
+  </div>
+  <div class="demo">
+    <div class="sw"><button aria-pressed="true" data-v="web">Página web</button> <button aria-pressed="false" data-v="app">Aplicación</button></div>
+    <div class="pant" id="pant"><h3>Asistencia QR</h3><div class="asis"><div class="qr" role="img" aria-label="Código QR de ejemplo"></div><ul class="lista"><li>✅ Ana, 8:00</li><li>✅ Luis, 8:04</li></ul></div><span id="accion">Ver reporte del día</span></div>
+    <p style="margin-top:.8rem">Ejemplo: control de asistencia con código QR.</p>
+  </div>
+</div>
+<section class="w" id="servicios">
+  <h2>Qué hacemos</h2>
+  <div class="serv">
+    <div><h3>Páginas web</h3><p>Sitios para presentar tu empresa, mostrar tu catálogo y recibir mensajes de clientes.</p></div>
+    <div><h3>Tiendas en línea</h3><p>Vende a cualquier hora con carrito, pagos y control de pedidos.</p></div>
+    <div><h3>Aplicaciones móviles</h3><p>Apps para Android y iPhone: reservas, entregas, clientes frecuentes y más.</p></div>
+  </div>
+</section>
+<section class="w" id="proceso">
+  <h2>Cómo trabajamos</h2>
+  <ol class="pasos">
+    <li><div><h3>Platicamos</h3><p>Nos cuentas qué necesitas y definimos alcance, plazo y presupuesto.</p></div></li>
+    <li><div><h3>Diseñamos</h3><p>Ves las pantallas y pides cambios antes de programar.</p></div></li>
+    <li><div><h3>Programamos</h3><p>Construimos por etapas y pruebas cada avance.</p></div></li>
+    <li><div><h3>Publicamos</h3><p>Lanzamos tu proyecto y te enseñamos a administrarlo.</p></div></li>
+  </ol>
+</section>
+<section class="w" id="contacto">
+  <h2>Cotiza tu proyecto</h2>
+  <form id="f">
+    <label>Nombre<input id="n" required></label>
+    <label>Tipo de proyecto<select id="t"><option value="8000">Página web</option><option value="18000">Tienda en línea</option><option value="35000">Aplicación móvil</option></select></label>
+    <fieldset><legend>Funciones adicionales</legend>
+      <label><input type="checkbox" data-p="6000">Asistencia con código QR</label>
+      <label><input type="checkbox" data-p="5000">Pagos en línea</label>
+      <label><input type="checkbox" data-p="4000">Usuarios e inicio de sesión</label>
+      <label><input type="checkbox" data-p="7000">Panel de administración y reportes</label>
+    </fieldset>
+    <label>Plazo de entrega<select id="u"><option value="1">Normal</option><option value="1.25">Urgente (25 % más)</option></select></label>
+    <label>Describe tu proyecto<textarea id="d" rows="4" required></textarea></label>
+    <div aria-live="polite">Total estimado<div id="total"></div><small>Precios de ejemplo. El precio final se confirma al revisar el proyecto.</small></div>
+    <button class="btn">Generar cotización</button>
+    <p id="res" hidden></p>
+    <div id="env" hidden><a class="btn" id="wa" target="_blank" rel="noopener">Enviar por WhatsApp</a> <a class="btn" id="mail" target="_blank" rel="noopener">Enviar por correo</a></div>
+  </form>
+</section>
+</main>
+<footer><div class="w">© 2026 Tecnoled. Páginas web y aplicaciones.<br>WhatsApp: <a href="https://wa.me/529531189639" target="_blank" rel="noopener">953 118 9639</a><br>Correo: <a href="mailto:angelmezacarrasco15@gmail.com">angelmezacarrasco15@gmail.com</a></div></footer>
+<script>
+const $=id=>document.getElementById(id);
+document.querySelectorAll('.sw button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('.sw button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  $('pant').classList.toggle('app',b.dataset.v==='app');
+  $('accion').textContent=b.dataset.v==='app'?'Escanear QR':'Ver reporte del día';
+});
+const extras=()=>[...document.querySelectorAll('[data-p]:checked')];
+const total=()=>((+$('t').value+extras().reduce((s,c)=>s+ +c.dataset.p,0))*+$('u').value).toLocaleString('es-MX',{style:'currency',currency:'MXN'});
+const pintar=()=>{$('total').textContent=total();$('res').hidden=true;$('env').hidden=true};
+$('f').oninput=pintar;
+$('f').onchange=pintar;
+pintar();
+$('f').onsubmit=e=>{
+  e.preventDefault();
+  $('res').hidden=false;
+  $('res').textContent=`Cotización Tecnoled\nCliente: ${$('n').value}\nProyecto: ${$('t').selectedOptions[0].text}\nFunciones: ${extras().map(c=>c.parentElement.textContent.trim()).join(', ')||'Ninguna adicional'}\nPlazo: ${$('u').selectedOptions[0].text}\nTotal estimado: ${total()}\nDetalles: ${$('d').value}\n\nCopia este texto y envíanoslo para confirmar.`;
+  const m=encodeURIComponent($('res').textContent.replace('\n\nCopia este texto y envíanoslo para confirmar.',''));
+  $('wa').href='https://wa.me/529531189639?text='+m;
+  $('mail').href='mailto:angelmezacarrasco15@gmail.com?subject='+encodeURIComponent('Cotización Tecnoled')+'&body='+m;
+  $('env').hidden=false;
+};
+</script>
+</body>
+</html>
